@@ -1,0 +1,13 @@
+# Ignore sensitive files
+*.key
+*.pem
+.env*
+*_token*
+*secret*
+
+# Ignore logs
+*.log
+
+# Ignore temp files
+*.tmp
+.DS_Store
